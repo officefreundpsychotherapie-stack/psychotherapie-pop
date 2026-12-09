@@ -445,6 +445,17 @@ const THERAPISTS = [
     note: AUSBILDUNG
   },
   {
+    name: "Maja Savic", title: "Dipl.-Oec.", suffix: "BA",
+    plz: "1090", bezirk: "Alsergrund",
+    address: "Müllnergasse 10/19", addressNote: "",
+    phone: "+43 664 7515 4191",
+    email: "savic.s.maja@gmail.com",
+    website: "https://www.maja-savic.com",
+    languages: ["Deutsch", "Serbisch/Kroatisch/Bosnisch", "Italienisch"],
+    specializations: [],
+    note: ""
+  },
+  {
     name: "Christina Seeböck", title: "Mag.", suffix: "",
     plz: "1090", bezirk: "Alsergrund",
     address: "Säulengasse 10/5", addressNote: "",
